@@ -33,7 +33,7 @@ so Facebook / Zalo / LinkedIn show the preview image.
    Without them the card simply uses the full cover image — it still works, just loads more data.
 
 ## What changed in v31
-- **Project titles on cards stay on one line:** long titles have a short card name (`"short"` in `js/projects.js`, e.g. Christmas 2025); the full title still shows in the case study and on hover. Any title still too long for its card ends in "…".
+- **Project titles on cards stay on one line:** long titles have a short card name (`"short"` in `js/projects.js`, e.g. Christmas 2025); the full title still shows in the case study and on hover. On narrow cards (portrait covers, phones) the title font shrinks down to 13px to stay on one line; only past that does it end in "…".
 - **Email in Contact no longer splits mid-word** (it stays on one line, shrinking slightly on narrow cards).
 - Toolkit: "Adobe Premiere Pro" → "Adobe Premiere".
 - `style.css` and `projects.js` load with `?v=31` so returning visitors get the new version; raise the number on each update.

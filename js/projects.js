@@ -139,6 +139,7 @@ const PROJECTS = [
  },
  {
   "title": "Day-Sales Shopee Banners",
+  "short": "Shopee Banners",
   "company": "os",
   "cat": "E-Commerce",
   "filter": "ecommerce",
@@ -486,6 +487,7 @@ const PROJECTS = [
  },
  {
   "title": "Day-Sales Website Banners",
+  "short": "Website Banners",
   "company": "os",
   "cat": "E-Commerce · Web",
   "filter": "ecommerce",
@@ -1176,6 +1178,7 @@ const PROJECTS = [
  },
  {
   "title": "\"Bản Sắc Việt\" Deal Thumbnails",
+  "short": "Bản Sắc Việt Deals",
   "company": "ysnt",
   "cat": "E-Commerce Visuals",
   "filter": "ecommerce",
@@ -1221,6 +1224,7 @@ const PROJECTS = [
  },
  {
   "title": "Tết Gift Set Thumbnails",
+  "short": "Tết Gift Thumbnails",
   "company": "ysnt",
   "cat": "E-Commerce Visuals",
   "filter": "ecommerce",
@@ -1270,6 +1274,7 @@ const PROJECTS = [
  },
  {
   "title": "November Voucher Campaign",
+  "short": "November Vouchers",
   "company": "ysnt",
   "cat": "E-Commerce Visuals",
   "filter": "ecommerce",
@@ -1314,6 +1319,7 @@ const PROJECTS = [
  },
  {
   "title": "\"Đại Tiệc Yến\" Combo Sale",
+  "short": "Đại Tiệc Yến Combo",
   "company": "ysnt",
   "cat": "Social Media",
   "filter": "social ecommerce",
@@ -1672,6 +1678,7 @@ const PROJECTS = [
  },
  {
   "title": "TDTU Discovery Day Games",
+  "short": "Discovery Day Games",
   "company": "tdtu",
   "cat": "Event POSM",
   "filter": "posm",
@@ -1753,6 +1760,7 @@ const PROJECTS = [
  },
  {
   "title": "App Campaign Key Visuals",
+  "short": "App Key Visuals",
   "company": "sm",
   "cat": "E-Commerce Visuals",
   "filter": "ecommerce social",
@@ -2204,6 +2212,7 @@ const PROJECTS = [
  },
  {
   "title": "Short-Form Video — ShopMi App",
+  "short": "ShopMi Short Video",
   "company": "sm",
   "cat": "Video",
   "filter": "video",
@@ -2455,6 +2464,7 @@ const PROJECTS = [
  },
  {
   "title": "DNC Body Scrub Catalogue",
+  "short": "DNC Catalogue",
   "company": "free",
   "cat": "Layout & Editorial",
   "filter": "layout",
@@ -2523,6 +2533,7 @@ const PROJECTS = [
  },
  {
   "title": "Print Ads — Marble Caffè & UNICEF",
+  "short": "Print Ads",
   "company": "free",
   "cat": "Print Ads",
   "filter": "posm",
@@ -2563,6 +2574,7 @@ const PROJECTS = [
  },
  {
   "title": "Changi Airport Tri-fold Brochure",
+  "short": "Changi Brochure",
   "company": "free",
   "cat": "Layout & Editorial",
   "filter": "layout",
@@ -3179,3 +3191,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'ArrowRight') openProject(+m.dataset.idx + 1);
   });
 });
+
+
+/* ======== V31 — keep each card title on one line ========
+   Long titles use their "short" name; if a card is still too narrow (portrait covers on phones),
+   the title's font shrinks in 0.5px steps down to 13px; past that it ends in "…". */
+(function () {
+  if (!('ResizeObserver' in window)) return;
+  const MIN = 13;
+  const fit = h => {
+    h.style.fontSize = '';
+    if (!h.clientWidth) return;
+    let fs = parseFloat(getComputedStyle(h).fontSize);
+    while (h.scrollWidth > h.clientWidth + 1 && fs > MIN) { fs -= .5; h.style.fontSize = fs + 'px'; }
+  };
+  const ro = new ResizeObserver(es => es.forEach(e => fit(e.target)));
+  const scan = () => document.querySelectorAll('.pfttl:not([data-fit])').forEach(h => { h.dataset.fit = 1; ro.observe(h); });
+  new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
+  scan();
+  if (document.fonts) document.fonts.ready.then(() => document.querySelectorAll('.pfttl').forEach(fit));
+})();

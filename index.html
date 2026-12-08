@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luise Nguyen — Digital Marketing Designer</title>
+    <meta name="description" content="Luise Nguyen — Digital Marketing Designer in Ho Chi Minh City. E-commerce and social campaign visuals, landing pages, livestream kits, POSM and short-form video.">
+    <meta name="theme-color" content="#C3187C">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Luise Nguyen — Digital Marketing Designer">
+    <meta property="og:description" content="Branding, social media, e-commerce visuals, POSM, layout and video design. Based in Ho Chi Minh City.">
+    <!-- After deploying, replace "img/og-cover.jpg" with the full URL (e.g. https://your-domain/img/og-cover.jpg):
+         Facebook, Zalo and LinkedIn only show the preview image when the URL is absolute. -->
+    <meta property="og:image" content="img/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Luise Nguyen — Digital Marketing Designer, Ho Chi Minh City">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231A1A2E'/%3E%3Ctext x='14' y='47' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%23fff'%3EL%3C/text%3E%3Ccircle cx='46' cy='44' r='5' fill='%23C3187C'/%3E%3C/svg%3E">
+    <!-- Fonts are self-hosted (css/fonts.css + /fonts) so the site never depends on Google Fonts -->
+    <link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <!-- Font Awesome (solid + brands are the only styles used) -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Luise Nguyen",
+      "alternateName": "Nguyễn Hoài Linh",
+      "jobTitle": "Digital Marketing Designer",
+      "worksFor": { "@type": "Organization", "name": "One Solution" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Ho Chi Minh City", "addressCountry": "VN" },
+      "email": "mailto:luisenguyenvaa@gmail.com",
+      "telephone": "+84931984032",
+      "image": "img/me.jpg",
+      "sameAs": ["https://www.behance.net/luisenguyen"],
+      "knowsAbout": ["Brand identity", "Social media design", "E-commerce visuals", "Landing page design", "POSM and print", "Layout and editorial design", "Video editing", "Generative AI"]
+    }
+    </script>
+  </head>
+
+  <body>
+
+    <!-- v19/v22: moving pastel gradient behind the page (shows through the frosted-glass surfaces) -->
+    <div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="ring"></i><i class="ring"></i></div>
+    <!-- "liquid glass" refraction for a few small surfaces (Chromium only, see .lg-ok in style.css) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <filter id="lgRefract" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.008 0.014" numOctaves="2" seed="7" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div class="noise"></div>
+    <div class="cO" id="cO"></div>
+    <div class="cI" id="cI"></div>
+
+    <!-- PRELOADER -->
+    <div id="pre">
+      <div class="pre-mark">LUISE.</div>
+      <div class="pre-n" id="preN">0<em>%</em></div>
+      <div class="pre-sub">Loading Portfolio</div>
+      <div class="pre-bar" id="preBar"></div>
+    </div>
+
+    <button id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- MOBILE MENU -->
+    <div id="mob">
+      <div class="mobx" id="mobX"><i class="fas fa-times"></i></div>
+      <a href="#cover">Home</a><a href="#about">About</a><a href="#skills">Toolkit</a>
+      <a href="#portfolio">Work</a><a href="#portfolio" data-pf-go="landing">Landing Page</a><a href="#contact">Contact</a>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="nav">
+      <div class="nw">
+        <a href="#cover" class="nlogo">LUISE<em>.</em></a>
+        <ul class="nlinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Toolkit</a></li>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#portfolio" data-pf-go="landing">Landing Page</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nright">
+          <button class="thbtn" id="thBtn" aria-label="Toggle dark mode"><i class="fas fa-sun" id="thIco"></i></button>
+          <a href="#contact" class="hirebtn">Get In Touch <i class="fas fa-arrow-right"></i></a>
+          <div class="ham" id="hamBtn"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== COVER (v26) =====================
+         Opening page: the title large in the centre, two small labels in the bottom corners. -->
+    <section id="cover" aria-label="Portfolio cover">
+      <div class="cvtitle">
+        <span class="cvline"><span class="cvw">Digital</span> <span class="cvw">Marketing</span></span>
+        <span class="cvline"><span class="cvw cvac" data-text="Designer">Designer</span></span>
+      </div>
+      <div class="cvcorner cvleft"><span class="cvdash"></span>Portfolio 2026</div>
+      <div class="cvcorner cvright">Luise Nguyen<span class="cvdash"></span></div>
+      <a href="#hero" class="cvscroll" aria-label="Scroll to the introduction"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero">
+      <div class="orb o1" id="o1"></div>
+      <div class="orb o2" id="o2"></div>
+      <div class="orb o3" id="o3"></div>
+      <div class="hwm" id="hwm">LUISE</div>
+      <div class="container position-relative" style="z-index:2">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="avail"><span class="adot"></span>Open to full-time opportunities</div>
+            <div class="hgreet">Hello, I'm</div>
+            <h1 class="hname" id="hName">Luise Nguyen</h1>
+            <div class="hfull" id="hFull">Nguyen Hoai Linh</div>
+            <div class="hrole" id="hRole">Digital Marketing Designer</div>
+            <p class="hdesc" id="hDesc">I design the visuals behind sales campaigns — e-commerce banners and thumbnails, social ads, landing pages, livestream kits and short-form video.</p>
+            <div class="hbtns" id="hBtns">
+              <a href="#portfolio" class="btd">View My Work <i class="fas fa-arrow-right"></i></a>
+              <a href="cv/Luise-Nguyen-CV.pdf" class="bto" download><i class="fas fa-file-arrow-down"></i> Download CV</a>
+            </div>
+          </div>
+          <div class="col-lg-5 hzone">
+            <div class="hblob" id="hBlob">
+              <img src="img/me.jpg" alt="Luise Nguyen in sunglasses against a red wall" fetchpriority="high" width="1100" height="1467">
+            </div>
+            <!-- v21: the two floating stats from the earlier portfolio, back on the photo -->
+            <div class="hcard c1" id="hC1">
+              <div class="hcv" data-count="30" data-suffix="+">30+</div>
+              <div class="hcl">Campaigns</div>
+            </div>
+            <div class="hcard c2" id="hC2">
+              <div class="hcv" data-count="3">3</div>
+              <div class="hcl">Years Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scrl">
+        <div class="scrlbar"></div>
+        <div class="scrltxt">Scroll</div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="mqsec">
+      <div class="mqtrack">
+        <span class="mqit">Campaign Key Visuals <em>★</em></span><span class="mqit">E-Commerce Visuals <em>★</em></span><span class="mqit">Social Ads <em>★</em></span><span class="mqit">Landing Pages <em>★</em></span><span class="mqit">Livestream Kits <em>★</em></span><span class="mqit">Short-Form Video <em>★</em></span><span class="mqit">POSM &amp; Print <em>★</em></span><span class="mqit">Layout &amp; Editorial <em>★</em></span><span class="mqit">Generative AI <em>★</em></span>
+        <span class="mqit">Campaign Key Visuals <em>★</em></span><span class="mqit">E-Commerce Visuals <em>★</em></span><span class="mqit">Social Ads <em>★</em></span><span class="mqit">Landing Pages <em>★</em></span><span class="mqit">Livestream Kits <em>★</em></span><span class="mqit">Short-Form Video <em>★</em></span><span class="mqit">POSM &amp; Print <em>★</em></span><span class="mqit">Layout &amp; Editorial <em>★</em></span><span class="mqit">Generative AI <em>★</em></span>
+      </div>
+    </div>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about">
+      <div class="bgn" style="top:-30px;right:-26px">01</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="abwrap">
+              <img class="abimg cutout" id="abImg" src="img/ab-portrait.webp" alt="Luise Nguyen smiling, wearing a cream vest" width="815" height="1120">
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="abcnt">
+              <div class="stag">Who I Am</div>
+              <h2 class="stitles">Campaign Visuals<br>That Help <em>Brands Sell</em></h2>
+              <p class="abbio">I'm <strong>Luise (Nguyen Hoai Linh)</strong>, a digital marketing designer in Ho Chi Minh City. For three years I've designed campaign visuals for e-commerce brands, a bird's-nest brand and a university, using generative AI to explore ideas and produce faster. The work is below, grouped by company; my CV has the full history.</p>
+              <div class="d-flex gap-3 flex-wrap">
+                <a href="#portfolio" class="btd">See My Work <i class="fas fa-arrow-right"></i></a>
+                <a href="cv/Luise-Nguyen-CV.pdf" class="bto" download><i class="fas fa-file-arrow-down"></i> CV (PDF)</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TOOLKIT ===================== -->
+    <!-- v21: dark panel with colour glow; each tool is a tall glass card (logo + what it is used for), name underneath -->
+    <section id="skills">
+      <div class="bgn" style="top:-30px;left:-26px">02</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="tkpanel">
+          <div class="tkhead">
+            <div class="stag">Toolkit</div>
+            <div class="tktitle">
+              <h2 class="stitle">Tools I <em>Work With</em></h2>
+              <p class="sdesc">The design, video and generative-AI tools I use day to day.</p>
+            </div>
+          </div>
+          <div class="tkgroup">
+            <div class="tklbl">Design &amp; Video</div>
+            <div class="tkg">
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/photoshop.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Compositing, retouching, banners</span></div><span class="tknm">Adobe Photoshop</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/illustrator.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Vector layouts, logos, print</span></div><span class="tknm">Adobe Illustrator</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/indesign.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Booklets, catalogues, magazines</span></div><span class="tknm">Adobe InDesign</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/premiere-pro.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Video edits for social</span></div><span class="tknm">Adobe Premiere Pro</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg tkinv" src="img/tools/capcut.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Fast-turnaround reels</span></div><span class="tknm">CapCut</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/canva.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Quick social templates</span></div><span class="tknm">Canva</span></div>
+            </div>
+          </div>
+          <div class="tkgroup">
+            <div class="tklbl">Generative AI</div>
+            <div class="tkg">
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/claude.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Ideas, copy &amp; prompts</span></div><span class="tknm">Claude</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg tkinv" src="img/tools/chatgpt.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Copy drafts &amp; brainstorming</span></div><span class="tknm">ChatGPT</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/gemini.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">Research, ideas &amp; image edits</span></div><span class="tknm">Gemini</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/google-flow.png" alt="" width="84" height="84" loading="lazy"><span class="tkuse">AI video scenes &amp; editing</span></div><span class="tknm">Google Flow</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg" src="img/tools/google-deepmind.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">AI video generation · Google</span></div><span class="tknm">Veo 3</span></div>
+              <div class="tki"><div class="tkcard"><img class="tkimg tkinv" src="img/tools/midjourney.svg" alt="" width="84" height="84" loading="lazy"><span class="tkuse">AI image generation</span></div><span class="tknm">Midjourney</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ===================== CONTENTS (v21) ===================== -->
+    <!-- Index of the work by category: each row opens Work Showcase filtered to it (counts filled in by js/projects.js) -->
+    <section id="contents">
+      <div class="bgn" style="top:-30px;left:-26px">03</div>
+      <div class="container position-relative" style="z-index:1">
+        <!-- v25: two columns — heading on the left (narrow, stays in view), the 7 categories on the right -->
+        <div class="tocgrid">
+        <div class="tocside">
+          <div class="stag">Contents</div>
+          <h2 class="stitle tochead">Explore The Work<br><em>By Category</em></h2>
+        </div>
+        <nav aria-label="Work by category">
+          <ul class="toclist">
+            <li><a class="tocrow" href="#portfolio" data-pf-go="ecommerce"><span class="tocno">01</span><span class="tocmain"><span class="tocttl">E-Commerce Visuals</span><span class="tocdesc">Shopee store designs, sale banners, thumbnails, vouchers and livestream backgrounds</span></span><span class="toccount" data-toc-count="ecommerce"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="social"><span class="tocno">02</span><span class="tocmain"><span class="tocttl">Social Media &amp; Key Visuals</span><span class="tocdesc">Campaign key visuals, posts and ads for every channel</span></span><span class="toccount" data-toc-count="social"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="video"><span class="tocno">03</span><span class="tocmain"><span class="tocttl">Short Video &amp; Gen AI</span><span class="tocdesc">Short-form edits, AI shorts and the daily weather series</span></span><span class="toccount" data-toc-count="video"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="landing"><span class="tocno">04</span><span class="tocmain"><span class="tocttl">Landing Pages</span><span class="tocdesc">Campaign pages you can open live</span></span><span class="toccount" data-toc-count="landing"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="posm"><span class="tocno">05</span><span class="tocmain"><span class="tocttl">POSM &amp; Print</span><span class="tocdesc">Event backdrops, standees, print collateral and ads</span></span><span class="toccount" data-toc-count="posm"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="layout"><span class="tocno">06</span><span class="tocmain"><span class="tocttl">Layout &amp; Editorial</span><span class="tocdesc">Magazine, catalogue, brochure and calendar layouts</span></span><span class="toccount" data-toc-count="layout"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+            <li><a class="tocrow" href="#portfolio" data-pf-go="branding"><span class="tocno">07</span><span class="tocmain"><span class="tocttl">Branding</span><span class="tocdesc">Brand identity for DNC Body Scrub</span></span><span class="toccount" data-toc-count="branding"></span><span class="tocarr"><i class="fas fa-arrow-down-right"></i></span></a></li>
+          </ul>
+        </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio">
+      <div class="bgn" style="top:-30px;left:-26px">04</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-5">
+            <div class="stag">Selected Work</div>
+            <h2 class="stitle">Work <em>Showcase</em></h2>
+          </div>
+          <div class="col-lg-7 d-flex align-items-end flex-column gap-3">
+            <p class="sdesc text-lg-end">Grouped by the company I made it for. Open any project to see the full set of visuals.</p>
+            <div class="pffilter">
+              <button class="pfbtn on" data-pf="all">All</button>
+              <button class="pfbtn" data-pf="branding">Branding</button>
+              <button class="pfbtn" data-pf="social">Social Media</button>
+              <button class="pfbtn" data-pf="ecommerce">E-Commerce</button>
+              <button class="pfbtn" data-pf="landing">Landing Page</button>
+              <button class="pfbtn" data-pf="posm">POSM</button>
+              <button class="pfbtn" data-pf="layout">Layout</button>
+              <button class="pfbtn" data-pf="video">Video</button>
+            </div>
+          </div>
+        </div>
+        <!-- Company groups and cards are generated from js/projects.js (COMPANIES + PROJECTS) -->
+        <div class="pfcos" id="pfGrid"></div>
+        <div class="pfempty" id="pfEmpty" hidden><i class="fas fa-hourglass-half"></i><div><b>Case studies coming soon</b><span>Projects for this category are being added. In the meantime, ask me for samples.</span></div><a href="#contact" class="bto">Ask for samples <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+
+    <!-- ===================== CONTACT ===================== -->
+    <!-- v22: same dark panel as the Toolkit (navy, magenta glow, pink accent); content unchanged -->
+    <section id="contact">
+      <div class="bgn" style="top:-30px;left:-26px">05</div>
+      <div class="container position-relative" style="z-index:1">
+        <div class="ctpanel">
+          <div class="cthead">
+            <div class="stag">Let's Connect</div>
+            <div class="cttitle">
+              <h2 class="stitle">Got a project in <em>mind?</em></h2>
+              <p class="sdesc">For a full-time role or a freelance brief, email me or message me on Zalo.</p>
+            </div>
+          </div>
+          <div class="ctgrid">
+            <a class="ctcard" href="mailto:luisenguyenvaa@gmail.com"><span class="ctico"><i class="fas fa-envelope"></i></span><span class="ctgo"><i class="fas fa-arrow-up-right"></i></span><span class="ctlbl">Email</span><span class="ctval">luisenguyenvaa@gmail.com</span></a>
+            <a class="ctcard" href="https://zalo.me/0931984032" target="_blank" rel="noopener"><span class="ctico"><i class="fas fa-phone"></i></span><span class="ctgo"><i class="fas fa-arrow-up-right"></i></span><span class="ctlbl">Phone · Zalo</span><span class="ctval">0931 984 032</span></a>
+            <a class="ctcard" href="https://www.behance.net/luisenguyen" target="_blank" rel="noopener"><span class="ctico"><i class="fab fa-behance"></i></span><span class="ctgo"><i class="fas fa-arrow-up-right"></i></span><span class="ctlbl">Behance</span><span class="ctval">behance.net/luisenguyen</span></a>
+            <a class="ctcard" href="cv/Luise-Nguyen-CV.pdf" download><span class="ctico"><i class="fas fa-file-arrow-down"></i></span><span class="ctgo"><i class="fas fa-arrow-up-right"></i></span><span class="ctlbl">CV</span><span class="ctval">Download PDF</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+      <div class="container">
+        <div class="fttop">
+          <div class="ftlogo">LUISE<em>.</em></div>
+          <nav class="ftnav">
+            <a href="#about">About</a><a href="#skills">Toolkit</a><a href="#portfolio">Work</a><a href="#portfolio" data-pf-go="landing">Landing Page</a><a href="#contact">Contact</a><a href="cv/Luise-Nguyen-CV.pdf" download>CV</a><a href="https://www.behance.net/luisenguyen" target="_blank" rel="noopener"><i class="fab fa-behance"></i> Behance</a>
+          </nav>
+        </div>
+        <div class="ftbot">
+          <div class="ftcopy">© <span id="yr">2026</span> <em>Luise Nguyen</em>. Designed &amp; built by me.</div>
+          <div class="ftcopy">Ho Chi Minh City, Vietnam</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================== CASE STUDY MODAL (filled by js/projects.js) ===================== -->
+    <div class="modal fade" id="pm" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title"></h5>
+            <div class="d-flex align-items-center gap-3 ms-auto"><span class="pmcount"></span><button type="button" class="pmclose" data-bs-dismiss="modal" aria-label="Close"><i class="fas fa-times"></i></button></div>
+          </div>
+          <div class="modal-body"></div>
+          <div class="modal-footer pmnav">
+            <button class="pmprev"><i class="fas fa-arrow-left"></i><small>Previous</small><span></span></button>
+            <button class="pmnext"><small>Next</small><span></span><i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SCRIPTS ===================== -->
+    <!-- jQuery -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap 5 JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- GSAP -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- page-flip (StPageFlip, MIT) for the magazine flip-book -->
+    <script src="js/page-flip.browser.js"></script>
+    <!-- projects data + renderer -->
+    <script src="js/projects.js"></script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+  </body>
+
+</html>

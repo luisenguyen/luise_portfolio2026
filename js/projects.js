@@ -1039,7 +1039,7 @@ const PROJECTS = [
  },
  {
   "title": "Landing Page — Đặt Bánh Trung Thu",
-  "short": "Đặt Bánh Trung Thu",
+  "short": "Bánh Trung Thu",
   "company": "ysnt",
   "cat": "Landing Page (UI)",
   "filter": "landing",
@@ -3206,7 +3206,8 @@ document.addEventListener('DOMContentLoaded', () => {
     while (h.scrollWidth > h.clientWidth + 1 && fs > MIN) { fs -= .5; h.style.fontSize = fs + 'px'; }
   };
   const ro = new ResizeObserver(es => es.forEach(e => fit(e.target)));
-  const scan = () => document.querySelectorAll('.pfttl:not([data-fit])').forEach(h => { h.dataset.fit = 1; ro.observe(h); });
+  const seen = new WeakSet();   // not a data- attribute: the gliding rows clone cards, and clones must be observed too
+  const scan = () => document.querySelectorAll('.pfttl').forEach(h => { if (!seen.has(h)) { seen.add(h); ro.observe(h); } });
   new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
   scan();
   if (document.fonts) document.fonts.ready.then(() => document.querySelectorAll('.pfttl').forEach(fit));

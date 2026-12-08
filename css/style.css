@@ -2495,3 +2495,9 @@ h1,h2,h3,h4,h5,h6,.hname,.stitle,.stitles,.nlogo,.ftlogo,.pre-mark,#mob a,.ctema
 .ctcv .ctval a:hover,.ctcv .ctval a:focus-visible{color:#FF6FB5;text-decoration-color:#FF6FB5}
 .ctcv .ctsep{opacity:.45}
 #contact .ctcv:hover .ctval{color:rgba(240,237,232,.66)}
+
+/* ======== V31 — One-line card titles, email that never splits mid-word ======== */
+.pfttl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#contact .ctval,.ctcard .ctval{overflow-wrap:normal;word-break:normal}
+#contact .ctmail{white-space:nowrap;font-size:clamp(.82rem,.62rem + .45vw,.95rem);letter-spacing:-.01em}
+@media(max-width:340px){#contact .ctmail{white-space:normal}}

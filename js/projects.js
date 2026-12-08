@@ -24,6 +24,7 @@
 const PROJECTS = [
  {
   "title": "TikTok Livestream Backgrounds",
+  "short": "Livestream Backgrounds",
   "company": "os",
   "cat": "E-Commerce · Livestream",
   "filter": "ecommerce video",
@@ -84,6 +85,7 @@ const PROJECTS = [
  },
  {
   "title": "Women’s Day 20.10 — \"One Day For Her\"",
+  "short": "Women’s Day 20.10",
   "company": "os",
   "cat": "Social · E-Commerce",
   "filter": "social ecommerce video",
@@ -185,6 +187,7 @@ const PROJECTS = [
  },
  {
   "title": "Social Media Assets — Day-Sales Brands",
+  "short": "Social Media Assets",
   "company": "os",
   "cat": "Social Media · Gen AI",
   "filter": "social",
@@ -372,6 +375,7 @@ const PROJECTS = [
  },
  {
   "title": "Daily Weather Forecast — AI Shorts",
+  "short": "Daily Weather Forecast",
   "company": "os",
   "cat": "Video · Gen AI",
   "filter": "video",
@@ -525,6 +529,7 @@ const PROJECTS = [
  },
  {
   "title": "Shopee Product Thumbnails — 3 Brands",
+  "short": "Shopee Thumbnails",
   "company": "os",
   "cat": "E-Commerce",
   "filter": "ecommerce",
@@ -586,6 +591,7 @@ const PROJECTS = [
  },
  {
   "title": "Mid-Autumn 2026 — \"Đón Ngày Thu Về\"",
+  "short": "Mid-Autumn 2026",
   "company": "os",
   "cat": "Social · E-Commerce",
   "filter": "social ecommerce",
@@ -643,6 +649,7 @@ const PROJECTS = [
  },
  {
   "title": "B2B Corporate Gifts — Tết 2026",
+  "short": "B2B Corporate Gifts",
   "company": "ysnt",
   "cat": "Social Media · Ads",
   "filter": "social",
@@ -727,6 +734,7 @@ const PROJECTS = [
  },
  {
   "title": "Mid-Autumn 2025 — \"Vui Hội Trăng Rằm\"",
+  "short": "Mid-Autumn 2025",
   "company": "ysnt",
   "cat": "Social Media · Event",
   "filter": "social video",
@@ -792,6 +800,7 @@ const PROJECTS = [
  },
  {
   "title": "Christmas 2025 — \"Đón Tuyết Đầu Mùa\"",
+  "short": "Christmas 2025",
   "company": "ysnt",
   "cat": "E-Commerce · Social",
   "filter": "ecommerce social video",
@@ -852,6 +861,7 @@ const PROJECTS = [
  },
  {
   "title": "Shopee Store Design",
+  "short": "Shopee Store",
   "company": "ysnt",
   "cat": "E-Commerce Visuals",
   "filter": "ecommerce",
@@ -989,6 +999,7 @@ const PROJECTS = [
  },
  {
   "title": "Landing Page — Bộ Quà Tặng Tết 2026",
+  "short": "Bộ Quà Tặng Tết 2026",
   "company": "ysnt",
   "cat": "Landing Page (UI)",
   "filter": "landing",
@@ -1026,6 +1037,7 @@ const PROJECTS = [
  },
  {
   "title": "Landing Page — Đặt Bánh Trung Thu",
+  "short": "Đặt Bánh Trung Thu",
   "company": "ysnt",
   "cat": "Landing Page (UI)",
   "filter": "landing",
@@ -1064,6 +1076,7 @@ const PROJECTS = [
  },
  {
   "title": "Landing Page — Cơ Hội Hợp Tác",
+  "short": "Cơ Hội Hợp Tác",
   "company": "ysnt",
   "cat": "Landing Page (UI)",
   "filter": "landing",
@@ -1106,6 +1119,7 @@ const PROJECTS = [
  },
  {
   "title": "Women’s Day 20.10 — \"Chiều Nàng Lên Deal\"",
+  "short": "Women’s Day 20.10",
   "company": "ysnt",
   "cat": "E-Commerce · Social",
   "filter": "ecommerce social",
@@ -1392,6 +1406,7 @@ const PROJECTS = [
  },
  {
   "title": "AUN-QA International Conference 2024",
+  "short": "AUN-QA Conference 2024",
   "company": "tdtu",
   "cat": "Event POSM",
   "filter": "posm",
@@ -1442,6 +1457,7 @@ const PROJECTS = [
  },
  {
   "title": "Admissions 2025 Print Collateral",
+  "short": "Admissions 2025",
   "company": "tdtu",
   "cat": "POSM · Layout",
   "filter": "posm layout",
@@ -1608,6 +1624,7 @@ const PROJECTS = [
  },
  {
   "title": "Graduation & Welcome K28 POSM",
+  "short": "Graduation & K28 POSM",
   "company": "tdtu",
   "cat": "Event POSM",
   "filter": "posm",
@@ -2617,7 +2634,7 @@ const PF_MIN_RATIO = 0.62;   // very tall covers (e.g. full landing-page screens
         </div>
         <div class="pfbody">
           <div class="pfcat">${p.cat}</div>
-          <h4 class="pfttl">${p.title}</h4>
+          <h4 class="pfttl" title="${p.title}">${p.short || p.title}</h4>
           <div class="pftags">${p.tags.map(t => `<span class="pftag">${t}</span>`).join('')}</div>
         </div>
       </button>

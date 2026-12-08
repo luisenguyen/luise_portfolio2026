@@ -2488,3 +2488,10 @@ h1,h2,h3,h4,h5,h6,.hname,.stitle,.stitles,.nlogo,.ftlogo,.pre-mark,#mob a,.ctema
 [data-theme=dark] .cvac{-webkit-text-stroke:0 transparent}
 [data-theme=dark] .cvac::after{-webkit-text-stroke-color:#FF6FB5}
 @media(prefers-reduced-motion:reduce){.cvac::after{animation:none;clip-path:inset(0 0 0 100%)}}
+
+/* ======== V30 — Two CVs (Tiếng Việt / English) ======== */
+.ctcv .ctval{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
+.ctcv .ctval a{color:inherit;font-weight:600;text-decoration:underline;text-decoration-color:rgba(255,111,181,.45);text-underline-offset:4px;transition:color .2s,text-decoration-color .2s}
+.ctcv .ctval a:hover,.ctcv .ctval a:focus-visible{color:#FF6FB5;text-decoration-color:#FF6FB5}
+.ctcv .ctsep{opacity:.45}
+#contact .ctcv:hover .ctval{color:rgba(240,237,232,.66)}

@@ -10,7 +10,7 @@ Static site: open `index.html` in a browser, or upload the whole folder to any s
 | Which company a project sits under / its order | `js/projects.js` → `"company"` and the project's position in the list (first 6 per company show before "Show N more"; 3 on phones) |
 | Toolkit (software logos) | `index.html` → `#skills`; logos in `img/tools/` (official SVGs) |
 | Contact links (email, Zalo, Behance, CV) | `index.html` → `#contact` |
-| CV | replace `cv/Luise-Nguyen-CV.pdf` (export from Illustrator with "Preserve Illustrator Editing Capabilities" OFF to keep it small) |
+| CV | two files: `cv/Linh-Nguyen-CV-Tieng-Viet.pdf` and `cv/Linh-Nguyen-CV-English.pdf` — replace them keeping the same names (export from Illustrator with "Preserve Illustrator Editing Capabilities" OFF to keep it small) |
 | Colors | `css/style.css` → `:root` tokens; each version's additions are at the bottom of the file (V2 … V7) |
 | Fonts | self-hosted: `css/fonts.css` + `fonts/` — Arimo (Arial look) for the name and headings, Nunito for text (both incl. Vietnamese) |
 | Link preview image | `img/og-cover.jpg` (1200×630) |
@@ -31,6 +31,9 @@ so Facebook / Zalo / LinkedIn show the preview image.
    `flipbook: {title, ratio, pages: [...]}` — a magazine/booklet the visitor can leaf through (see "Book & Magazine Design").
 5. Optional but recommended: add `"thumb"` (small WebP for the card) and `"ratio"` (cover width ÷ height).
    Without them the card simply uses the full cover image — it still works, just loads more data.
+
+## What changed in v30
+- **Two CVs, Vietnamese and English** (`cv/Linh-Nguyen-CV-Tieng-Viet.pdf`, `cv/Linh-Nguyen-CV-English.pdf`); the old `Luise-Nguyen-CV.pdf` is removed. Hero and About show two buttons ("CV Tiếng Việt", "CV English"); the CV contact card has two links; the footer has "CV (VI)" and "CV (EN)".
 
 ## What changed in v29
 - **About (01) photo cropped** to the framing the user sent: head down to the first button of the vest, no legs. New file `img/ab-portrait.webp` (815×1120, transparent background kept); `img/ab-img.webp` removed. The photo now fills more of its card.

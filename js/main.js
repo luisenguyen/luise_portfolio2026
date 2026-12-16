@@ -110,32 +110,39 @@ function runFloatCounters() {
 }
 
 
-/* ======== CURSOR ======== */
+/* ======== CURSOR ========
+   v50: a holographic arrow (inline SVG in #cI, tip at the pointer) with a soft glow (#cO) that trails a little behind.
+   Only on a real mouse; the system cursor is hidden once the mouse moves (html.cc), text fields keep the text cursor. */
 const cO = document.getElementById('cO'),
     cI = document.getElementById('cI');
-let mX = 0,
-    mY = 0,
-    oX = 0,
-    oY = 0;
+const curMQ = matchMedia('(hover:hover) and (pointer:fine) and (min-width:769px)');
+const CUR_HOV = 'a,button,[role="button"],label,select,summary,.pfi,.pfcard,[data-lb],[data-fb],.lpstage,.shpcar,.fbgrid img,.ttph';
+const CUR_TXT = 'input:not([type=submit]):not([type=button]):not([type=checkbox]):not([type=radio]),textarea,[contenteditable="true"]';
+let mX = -100,
+    mY = -100,
+    oX = -100,
+    oY = -100;
 document.addEventListener('mousemove', e => {
     mX = e.clientX;
     mY = e.clientY;
-    cI.style.left = mX + 'px';
-    cI.style.top = mY + 'px';
-});
+    cI.style.transform = `translate3d(${mX}px,${mY}px,0)`;
+    if (curMQ.matches) document.documentElement.classList.add('cc');
+    document.documentElement.classList.remove('cur-off');
+}, { passive: true });
 (function animCur() {
-    oX += (mX - oX) * .1;
-    oY += (mY - oY) * .1;
-    cO.style.left = oX + 'px';
-    cO.style.top = oY + 'px';
+    oX += (mX - oX) * .18;
+    oY += (mY - oY) * .18;
+    cO.style.transform = `translate3d(${oX}px,${oY}px,0)`;
     requestAnimationFrame(animCur);
 })();
-document.addEventListener('mousedown', () => cO.classList.add('clk'));
-document.addEventListener('mouseup', () => cO.classList.remove('clk'));
-document.querySelectorAll('a,button,.pfcard').forEach(el => {
-    el.addEventListener('mouseenter', () => cO.classList.add('hov'));
-    el.addEventListener('mouseleave', () => cO.classList.remove('hov'));
+document.addEventListener('mouseover', e => {
+    const t = e.target instanceof Element ? e.target : null;
+    const txt = !!(t && t.closest(CUR_TXT)), hov = !txt && !!(t && t.closest(CUR_HOV));
+    [cO, cI].forEach(c => { c.classList.toggle('hov', hov); c.classList.toggle('txt', txt); });
 });
+document.addEventListener('mouseout', e => { if (!e.relatedTarget) document.documentElement.classList.add('cur-off'); });
+document.addEventListener('mousedown', () => { cO.classList.add('clk'); cI.classList.add('clk'); });
+document.addEventListener('mouseup', () => { cO.classList.remove('clk'); cI.classList.remove('clk'); });
 
 /* ======== MOUSE PARALLAX (HERO) ======== */
 document.addEventListener('mousemove', e => {
@@ -215,49 +222,7 @@ $('#thBtn').on('click', () => setTheme(theme === 'light' ? 'dark' : 'light'));
 
 /* ======== GSAP SCROLL ANIMATIONS ======== */
 
-// About image clip-path reveal
-gsap.fromTo('#abImg', {
-    clipPath: 'inset(0 0 100% 0)'
-}, {
-    clipPath: 'inset(0 0 0% 0)',
-    duration: 1.4,
-    ease: 'power4.inOut',
-    scrollTrigger: {
-        trigger: '#about',
-        start: 'top 76%',
-        once: true
-    }
-});
-
-// About title
-gsap.from('#about .stitles', {
-    y: 55,
-    opacity: 0,
-    duration: 1,
-    ease: 'power4.out',
-    scrollTrigger: {
-        trigger: '#about',
-        start: 'top 72%',
-        once: true
-    }
-});
-
-// About bio paragraphs
-gsap.utils.toArray('#about .abbio').forEach((el, i) => {
-    gsap.from(el, {
-        y: 30,
-        opacity: 0,
-        duration: .9,
-        ease: 'power3.out',
-        delay: i * .1,
-        scrollTrigger: {
-            trigger: '#about',
-            start: 'top 65%',
-            once: true
-        }
-    });
-});
-
+// (v32: the About section is merged into the intro at the top; its scroll animations are gone)
 
 // Toolkit tiles (v12)
 gsap.utils.toArray('.tkgroup').forEach(g => {

@@ -1,0 +1,390 @@
+{
+ "tiktok-livestream-backgrounds": {
+  "style": "bleed",
+  "src": [
+   "img/work/os-livestream/01.jpg"
+  ]
+ },
+ "women-s-day-20-10-one-day-for-her": {
+  "style": "bleed",
+  "src": [
+   "img/work/os-kv-20-10/02.jpg"
+  ],
+  "vy": 0.1
+ },
+ "social-media-assets-day-sales-brands": {
+  "style": "bleed",
+  "src": [
+   "img/work/os-social-assets/05.jpg"
+  ],
+  "vy": 0
+ },
+ "ai-short-videos": {
+  "style": "tri",
+  "src": [
+   "video/os-ai-video-03.jpg",
+   "video/os-ai-video-04.jpg",
+   "video/os-ai-video-05.jpg"
+  ]
+ },
+ "daily-weather-forecast-ai-shorts": {
+  "style": "phone",
+  "src": [
+   "img/work/os-weather-shorts/03.jpg"
+  ]
+ },
+ "shopee-product-thumbnails-3-brands": {
+  "style": "bleed",
+  "src": [
+   "img/work/os-shopee-thumbnails/02.jpg"
+  ]
+ },
+ "mid-autumn-2026-don-ngay-thu-ve": {
+  "style": "bleed",
+  "src": [
+   "img/work/os-trung-thu-2026/06.jpg"
+  ],
+  "vy": 0.2
+ },
+ "b2b-corporate-gifts-tet-2026": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-b2b-tet-2026/02.jpg"
+  ],
+  "vy": 0.15
+ },
+ "mid-autumn-2025-vui-hoi-trang-ram": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-trung-thu-2025/01.jpg"
+  ]
+ },
+ "christmas-2025-don-tuyet-dau-mua": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-christmas-2025/02.jpg"
+  ],
+  "vy": 0.25
+ },
+ "shopee-store-design": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-shopee-store/01.jpg"
+  ],
+  "vy": 0.15
+ },
+ "short-form-video": {
+  "style": "phone",
+  "src": [
+   "video/ysnt-short-video-09.jpg"
+  ]
+ },
+ "landing-page-bo-qua-tang-tet-2026": {
+  "style": "bleed",
+  "src": [
+   "img/work/lp/lp-tet-2026.jpg"
+  ]
+ },
+ "landing-page-dat-banh-trung-thu": {
+  "style": "bleed",
+  "src": [
+   "img/work/lp/lp-trung-thu-2025.jpg"
+  ],
+  "vy": 0
+ },
+ "landing-page-co-hoi-hop-tac": {
+  "style": "bleed",
+  "src": [
+   "img/work/lp/lp-co-hoi-hop-tac.jpg"
+  ],
+  "vy": 0
+ },
+ "women-s-day-20-10-chieu-nang-len-deal": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-thang-cua-nang/09.jpg"
+  ]
+ },
+ "tet-gift-set-thumbnails": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-tet-gift-thumbnails/20.jpg"
+  ],
+  "vy": 0.4
+ },
+ "november-voucher-campaign": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-voucher-t11/05.jpg"
+  ],
+  "vy": 0.2
+ },
+ "dai-tiec-yen-combo-sale": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-dai-tiec-yen/01.jpg"
+  ],
+  "vy": 0.2
+ },
+ "uav-competition-2024": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-uav-2024/02.jpg"
+  ]
+ },
+ "aun-qa-international-conference-2024": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-aun-qa-2024/01.jpg"
+  ]
+ },
+ "admissions-2025-print-collateral": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-admissions-2025/01.jpg"
+  ]
+ },
+ "book-magazine-design": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-magazine-2024/cover.jpg"
+  ]
+ },
+ "graduation-welcome-k28-posm": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-graduation-welcome/01.jpg"
+  ]
+ },
+ "tdtu-discovery-day-games": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-discovery-games/01.jpg"
+  ]
+ },
+ "desk-calendar-tet-2025": {
+  "style": "bleed",
+  "src": [
+   "img/work/tdtu-calendar-tet-2025/01.jpg"
+  ]
+ },
+ "app-campaign-key-visuals": {
+  "style": "bleed",
+  "src": [
+   "img/work/sm-campaigns/v15-8.jpg"
+  ]
+ },
+ "product-social-posts": {
+  "style": "bleed",
+  "src": [
+   "img/work/sm-social-posts/v13-1.jpg"
+  ]
+ },
+ "short-form-video-shopmi-app": {
+  "style": "phone",
+  "src": [
+   "video/sm-short-video-04.jpg"
+  ]
+ },
+ "sunhouse": {
+  "style": "bleed",
+  "src": [
+   "img/work/sunhouse/07.jpg"
+  ],
+  "vy": 0.1
+ },
+ "dnc-body-scrub": {
+  "style": "bleed",
+  "src": [
+   "img/work/dnc-branding/board-11.jpg"
+  ]
+ },
+ "aura-clinic": {
+  "style": "bleed",
+  "src": [
+   "img/work/aura-clinic/cover-src.jpg"
+  ]
+ },
+ "dnc-body-scrub-catalogue": {
+  "style": "bleed",
+  "src": [
+   "img/work/dnc-catalogue/01.jpg"
+  ]
+ },
+ "print-ads-marble-caffe-unicef": {
+  "style": "bleed",
+  "src": [
+   "img/work/print-ads/01.jpg"
+  ]
+ },
+ "changi-airport-tri-fold-brochure": {
+  "style": "bleed",
+  "src": [
+   "img/work/changi-brochure/01.jpg"
+  ]
+ },
+ "shopee-product-thumbnails-3-brands@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/os-shopee-thumbnails/02.jpg"
+  ]
+ },
+ "tiktok-livestream-backgrounds@hero": {
+  "style": "phone",
+  "src": [
+   "img/work/os-livestream/02.jpg"
+  ]
+ },
+ "shopee-store-design@hero": {
+  "style": "phone",
+  "src": [
+   "img/work/ysnt-shopee-store/11.jpg"
+  ]
+ },
+ "november-voucher-campaign@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-voucher-t11/07.jpg"
+  ]
+ },
+ "tet-gift-set-thumbnails@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-tet-gift-thumbnails/02.jpg"
+  ]
+ },
+ "landing-page-co-hoi-hop-tac@hero": {
+  "style": "browser",
+  "src": [
+   "img/work/lp/lp-co-hoi-hop-tac.jpg"
+  ]
+ },
+ "landing-page-bo-qua-tang-tet-2026@hero": {
+  "style": "browser",
+  "src": [
+   "img/work/lp/lp-tet-2026.jpg"
+  ]
+ },
+ "landing-page-dat-banh-trung-thu@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/lp/lp-trung-thu-2025.jpg"
+  ]
+ },
+ "mid-autumn-2026-don-ngay-thu-ve@hero": {
+  "style": "tri",
+  "src": [
+   "img/work/os-trung-thu-2026/06.jpg",
+   "img/work/os-trung-thu-2026/07.jpg",
+   "img/work/os-trung-thu-2026/08.jpg"
+  ]
+ },
+ "women-s-day-20-10-one-day-for-her@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/os-kv-20-10/02.jpg"
+  ]
+ },
+ "social-media-assets-day-sales-brands@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/os-social-assets/05.jpg"
+  ]
+ },
+ "b2b-corporate-gifts-tet-2026@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-b2b-tet-2026/02.jpg"
+  ]
+ },
+ "christmas-2025-don-tuyet-dau-mua@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-christmas-2025/01.jpg"
+  ]
+ },
+ "mid-autumn-2025-vui-hoi-trang-ram@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-trung-thu-2025/01.jpg"
+  ]
+ },
+ "women-s-day-20-10-chieu-nang-len-deal@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-thang-cua-nang/09.jpg"
+  ]
+ },
+ "dai-tiec-yen-combo-sale@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/ysnt-dai-tiec-yen/01.jpg"
+  ]
+ },
+ "app-campaign-key-visuals@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/sm-campaigns/bd-26.jpg"
+  ],
+  "mw": 0.86
+ },
+ "product-social-posts@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/sm-social-posts/v13-1.jpg"
+  ]
+ },
+ "aura-clinic@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/aura-clinic/ig-04.jpg"
+  ]
+ },
+ "sunhouse@hero": {
+  "style": "flat",
+  "src": [
+   "img/work/sunhouse/07.jpg"
+  ]
+ },
+ "tet-gift-set-thumbnails@cover-v41": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-tet-gift-thumbnails/02.jpg"
+  ]
+ },
+ "zalo-mini-app-launch": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-zalo-mini-app/02.jpg"
+  ],
+  "vy": 0.35
+ },
+ "nest-art-paradise": {
+  "style": "bleed",
+  "src": [
+   "img/work/ysnt-nest-art-paradise/06.jpg"
+  ],
+  "vy": 0.135
+ },
+ "motion-videos-yen-sao-nha-trang": {
+  "style": "phone",
+  "src": [
+   "video/ysnt-short-video-04.jpg"
+  ]
+ },
+ "motion-videos-shopmi-app": {
+  "style": "phone",
+  "src": [
+   "video/sm-short-video-01.jpg"
+  ]
+ },
+ "shopee-summer-sales-2026": {
+  "style": "tri",
+  "src": [
+   "img/work/ysnt-shopee-store/16.jpg",
+   "img/work/ysnt-shopee-store/15.jpg",
+   "img/work/ysnt-shopee-store/17.jpg"
+  ],
+  "th": 0.62
+ }
+}

@@ -1,4 +1,4 @@
-# Luise Nguyen — Portfolio Site (v50)
+# Luise Nguyen — Portfolio Site (v51)
 
 Static site: open `index.html` in a browser, or upload the whole folder to any static host (Netlify, Vercel, GitHub Pages).
 
@@ -10,7 +10,7 @@ Static site: open `index.html` in a browser, or upload the whole folder to any s
 | Which company a project sits under / its order | `js/projects.js` → `"company"` and the project's position in the list (first 6 per company show before "Show N more"; 3 on phones) |
 | Toolkit (software logos) | `index.html` → `#skills`; logos in `img/tools/` (official SVGs) |
 | Contact links (email, Zalo, Behance, CV) | `index.html` → `#contact` |
-| CV | two files: `cv/Linh-Nguyen-CV-Tieng-Viet.pdf` and `cv/Linh-Nguyen-CV-English.pdf` — replace them keeping the same names (export from Illustrator with "Preserve Illustrator Editing Capabilities" OFF to keep it small) |
+| CV | two files: `cv/Linh-Nguyen-Multimedia-Designer-CV-English.pdf` and `cv/Linh-Nguyen-Multimedia-Designer-CV-Tieng-Viet.pdf` — replace them keeping the same names |
 | Colors | `css/style.css` → `:root` tokens; each version's additions are at the bottom of the file (V2 … V7) |
 | Fonts | self-hosted: `css/fonts.css` + `fonts/` — Arimo (Arial look) for the name and headings, Nunito for text (both incl. Vietnamese) |
 | Link preview image | `img/og-cover.jpg` (1200×630) |
@@ -31,6 +31,11 @@ so Facebook / Zalo / LinkedIn show the preview image.
    `flipbook: {title, ratio, pages: [...]}` — a magazine/booklet the visitor can leaf through (see "Book & Magazine Design").
 5. Optional but recommended: add `"thumb"` (small WebP for the card) and `"ratio"` (cover width ÷ height).
    Without them the card simply uses the full cover image — it still works, just loads more data.
+
+## What changed in v51
+- **Title is now "Multimedia Designer"** everywhere: cover ("Multimedia / Designer"), hero, page title, search/social description, profile data (JSON-LD) and the link-preview image `img/og-cover.jpg` (same Kanit 500 pink line, only the words changed).
+- **New CVs (Multimedia Designer):** `cv/Linh-Nguyen-Multimedia-Designer-CV-English.pdf` and `cv/Linh-Nguyen-Multimedia-Designer-CV-Tieng-Viet.pdf`; every CV link (menu, Resume dropdown, hero, contact card, footer) points to them. The old CV files are removed. New file names, so nobody gets a cached old CV.
+- `projects.js?v=51`, `style.css?v=51`, `main.js?v=51`.
 
 ## What changed in v50
 - **Removed Day-Sales — Shopee Banners** (data, `img/work/os-shopee-banners/`, cover and cover spec).
